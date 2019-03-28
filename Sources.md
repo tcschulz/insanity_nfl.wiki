@@ -1,0 +1,11 @@
+1. http://www.codeexpertz.com/blog/nodejs/nodejs-creating-html-form-post-method
+2. https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
+3. https://reactjs.org/tutorial/tutorial.html
+4. https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
+5. https://docs.djangoproject.com/en/2.1/intro/tutorial01/
+6. https://docs.djangoproject.com/en/2.1/intro/tutorial02/
+7. https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_nodejs_express.html
+8. https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys
+9. https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html
+10. https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey
+11. https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-configuration.html
