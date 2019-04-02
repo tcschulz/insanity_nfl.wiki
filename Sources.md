@@ -9,3 +9,4 @@
 9. https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html
 10. https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey
 11. https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-configuration.html
+12. https://stackoverflow.com/questions/22795357/502-bad-gateway-deploying-express-generator-template-on-elastic-beanstalk
